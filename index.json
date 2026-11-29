@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:58:26Z",
+  "generatedAt": "2026-11-29T07:22:25Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,63 @@
     }
   ],
   "entries": [
+    {
+      "id": "lucians-place:wioP8Cl-n0c:jm3cmo1135",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 28 November 2026",
+      "publishedAt": "2026-11-29T05:00:05Z",
+      "puzzleUrl": "https://sudokupad.app/jm3cmo1135",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=wioP8Cl-n0c"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "wioP8Cl-n0c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wioP8Cl-n0c/hqdefault.jpg",
+        "durationSeconds": 687
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:KaB7zvMpNQY:yt4p0nfbt2",
+      "sourceId": "cracking-the-cryptic",
+      "title": "What? A Sudoku with SIX Given Digits?",
+      "publishedAt": "2026-11-28T23:00:00Z",
+      "puzzleUrl": "https://sudokupad.app/yt4p0nfbt2",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=KaB7zvMpNQY"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "KaB7zvMpNQY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KaB7zvMpNQY/hqdefault.jpg",
+        "durationSeconds": 2767
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:Ae7ufnZCpn8:i1rhujmhql",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Build Your Own Puzzle. Then Solve It!!",
+      "publishedAt": "2026-11-28T20:30:32Z",
+      "puzzleUrl": "https://sudokupad.app/i1rhujmhql",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=Ae7ufnZCpn8"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "Ae7ufnZCpn8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Ae7ufnZCpn8/hqdefault.jpg",
+        "durationSeconds": 6189
+      }
+    },
     {
       "id": "lucians-place:nIYXT-5BRdo:jy862st4as",
       "sourceId": "lucians-place",
