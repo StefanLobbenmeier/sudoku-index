@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:57:20Z",
+  "generatedAt": "2026-12-02T02:19:11Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,63 @@
     }
   ],
   "entries": [
+    {
+      "id": "cracking-the-cryptic:NHtd2tPfNW4:0w58mhra60",
+      "sourceId": "cracking-the-cryptic",
+      "title": "On the Approachable Side - of the Warehouse",
+      "publishedAt": "2026-12-01T23:00:10Z",
+      "puzzleUrl": "https://sudokupad.app/0w58mhra60",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=NHtd2tPfNW4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "NHtd2tPfNW4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NHtd2tPfNW4/hqdefault.jpg",
+        "durationSeconds": 1854
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:2SA5ZzKdMuY:g6htvudzi4",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Phistomefel Says This Puzzle Is \"Great\"!",
+      "publishedAt": "2026-12-01T20:30:33Z",
+      "puzzleUrl": "https://sudokupad.app/g6htvudzi4",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=2SA5ZzKdMuY"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "2SA5ZzKdMuY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2SA5ZzKdMuY/hqdefault.jpg",
+        "durationSeconds": 4475
+      }
+    },
+    {
+      "id": "lucians-place:bJMTM3skoPM:s10btmalz3",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 30 November 2026",
+      "publishedAt": "2026-12-01T05:00:36Z",
+      "puzzleUrl": "https://sudokupad.app/s10btmalz3",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=bJMTM3skoPM"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "bJMTM3skoPM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bJMTM3skoPM/hqdefault.jpg",
+        "durationSeconds": 590
+      }
+    },
     {
       "id": "cracking-the-cryptic:AemjX6uC-SQ:miv3ga5wzf",
       "sourceId": "cracking-the-cryptic",
