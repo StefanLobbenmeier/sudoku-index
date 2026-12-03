@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:19:11Z",
+  "generatedAt": "2026-12-03T07:11:23Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,82 @@
     }
   ],
   "entries": [
+    {
+      "id": "lucians-place:71PytVN-3Oo:ldgh3h3kas",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 2 December 2026",
+      "publishedAt": "2026-12-03T05:00:09Z",
+      "puzzleUrl": "https://sudokupad.app/ldgh3h3kas",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=71PytVN-3Oo"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "71PytVN-3Oo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/71PytVN-3Oo/hqdefault.jpg",
+        "durationSeconds": 1024
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:-WaOdZBxfyg:7y16djtnp7",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Around and Back Again",
+      "publishedAt": "2026-12-02T23:00:21Z",
+      "puzzleUrl": "https://sudokupad.app/7y16djtnp7",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=-WaOdZBxfyg"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "-WaOdZBxfyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-WaOdZBxfyg/hqdefault.jpg",
+        "durationSeconds": 1258
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:Hy_8BBZCFc4:mlzs37l3pq",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Pole Position Sudoku!",
+      "publishedAt": "2026-12-02T20:30:36Z",
+      "puzzleUrl": "https://sudokupad.app/mlzs37l3pq",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=Hy_8BBZCFc4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "Hy_8BBZCFc4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hy_8BBZCFc4/hqdefault.jpg",
+        "durationSeconds": 2278
+      }
+    },
+    {
+      "id": "lucians-place:w1d5EXNuvnw:ntato1u35k",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 1 December 2026",
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "puzzleUrl": "https://sudokupad.app/ntato1u35k",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=w1d5EXNuvnw"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "w1d5EXNuvnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w1d5EXNuvnw/hqdefault.jpg",
+        "durationSeconds": 491
+      }
+    },
     {
       "id": "cracking-the-cryptic:NHtd2tPfNW4:0w58mhra60",
       "sourceId": "cracking-the-cryptic",
