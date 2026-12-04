@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:11:23Z",
+  "generatedAt": "2026-12-04T07:53:22Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,44 @@
     }
   ],
   "entries": [
+    {
+      "id": "lucians-place:amfzkhGxJVo:gh2pcqmyn6",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 3 December 2026",
+      "publishedAt": "2026-12-04T05:00:30Z",
+      "puzzleUrl": "https://sudokupad.app/gh2pcqmyn6",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=amfzkhGxJVo"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "amfzkhGxJVo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/amfzkhGxJVo/hqdefault.jpg",
+        "durationSeconds": 391
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:B4RQbsEhhig:dnkc2vq9y5",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Marvellous Mr Marty Sears Does it Again",
+      "publishedAt": "2026-12-03T23:00:15Z",
+      "puzzleUrl": "https://sudokupad.app/dnkc2vq9y5",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=B4RQbsEhhig"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "B4RQbsEhhig",
+        "thumbnailUrl": "https://i.ytimg.com/vi/B4RQbsEhhig/hqdefault.jpg",
+        "durationSeconds": 3553
+      }
+    },
     {
       "id": "lucians-place:71PytVN-3Oo:ldgh3h3kas",
       "sourceId": "lucians-place",
@@ -40,7 +78,7 @@
     {
       "id": "cracking-the-cryptic:-WaOdZBxfyg:7y16djtnp7",
       "sourceId": "cracking-the-cryptic",
-      "title": "Around and Back Again",
+      "title": "An Approachable Circuit",
       "publishedAt": "2026-12-02T23:00:21Z",
       "puzzleUrl": "https://sudokupad.app/7y16djtnp7",
       "links": [
