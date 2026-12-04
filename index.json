@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:53:22Z",
+  "generatedAt": "2026-12-04T20:46:40Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,25 @@
     }
   ],
   "entries": [
+    {
+      "id": "cracking-the-cryptic:I2ErrWwA1kM:gr1ueqmtky",
+      "sourceId": "cracking-the-cryptic",
+      "title": "\"Well, That's Clearly Impossible.\"",
+      "publishedAt": "2026-12-04T20:30:04Z",
+      "puzzleUrl": "https://sudokupad.app/gr1ueqmtky",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=I2ErrWwA1kM"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "I2ErrWwA1kM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/I2ErrWwA1kM/hqdefault.jpg",
+        "durationSeconds": 6043
+      }
+    },
     {
       "id": "lucians-place:amfzkhGxJVo:gh2pcqmyn6",
       "sourceId": "lucians-place",
