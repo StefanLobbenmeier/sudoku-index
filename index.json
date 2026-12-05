@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:46:40Z",
+  "generatedAt": "2026-12-05T07:41:13Z",
   "sources": [
     {
       "id": "cracking-the-cryptic",
@@ -18,6 +18,44 @@
     }
   ],
   "entries": [
+    {
+      "id": "lucians-place:CB9myzwPZcY:z13zc5ui6o",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 4 December 2026",
+      "publishedAt": "2026-12-05T05:00:06Z",
+      "puzzleUrl": "https://sudokupad.app/z13zc5ui6o",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=CB9myzwPZcY"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "CB9myzwPZcY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CB9myzwPZcY/hqdefault.jpg",
+        "durationSeconds": 557
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:sxcHphLzMKs:wxvv8gu4co",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Deceptively Difficult",
+      "publishedAt": "2026-12-04T23:30:33Z",
+      "puzzleUrl": "https://sudokupad.app/wxvv8gu4co",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=sxcHphLzMKs"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "sxcHphLzMKs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sxcHphLzMKs/hqdefault.jpg",
+        "durationSeconds": 6274
+      }
+    },
     {
       "id": "cracking-the-cryptic:I2ErrWwA1kM:gr1ueqmtky",
       "sourceId": "cracking-the-cryptic",
