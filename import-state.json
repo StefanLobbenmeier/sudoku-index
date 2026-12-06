@@ -1,14 +1,14 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2026-11-06T01:24:00Z",
-      "unscannedVideosEstimate": 8388,
-      "pageToken": "EAAaHlBUOkNESWlFRVF3TlRFNU5rTTFNVGMzTmpjMlJEYw",
-      "pageOffset": 50
+      "before": "2026-10-07T01:24:00Z",
+      "unscannedVideosEstimate": 8259,
+      "pageToken": "EAAaH1BUOkNNZ0JJaEJET0RFM016WXdOMEZDUmtNeE16RTI",
+      "pageOffset": 200
     },
     "lucians-place": {
-      "before": "2026-11-06T01:24:00Z",
-      "unscannedVideosEstimate": 1520
+      "before": "2026-10-07T01:24:00Z",
+      "unscannedVideosEstimate": 1490
     }
   },
   "puzzles": {
@@ -1133,9 +1133,115 @@
         "Arrows"
       ],
       "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/cGZscDU1MTJzaA.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/dWRlamU2YzIzaQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/aTlwODh3dTN6NA.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/b2x0eHExYWgzOQ.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/ZTd0dTd5MzVpag.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/Mzl5a2dqcnN1Mg.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/NzkzcjhxaDhidQ.json": {
+      "rules": [
+        "Thermometers"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MDkxMi1vZGQtZXZlbi12Mg.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/Yzc2dHJmMWpybw.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/djRqODc1Nm1qOQ.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MDkwOS1uZXZlci1taW5kLXRoZS1kYXRl.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/dnBzcnJ6MzBzag.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/NjFnMXRzZzg2aw.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MDkwNi1kaWFnb25hbC1naXZlbnM.json": {
+      "rules": [
+        "Diagonal"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/b2FoMHZqZHUxaA.json": {
+      "rules": [
+        "Quadruples"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/ZWV5aGh0anllYQ.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/b2NncHd4cGpkcg.json": {
+      "rules": [
+        "Quadruples"
+      ],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
+    },
+    "puzzles/c24xOHE4eWtoZw.json": {
+      "rules": [],
+      "version": "a0231904c186d7b0edbb81395d9d89d9d076a11c4a072807e12f7f0b218f0020"
     }
   },
   "pendingEntries": [
+    {
+      "id": "lucians-place:cVlPuQDcAuk:pflp5512sh",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 5 December 2026",
+      "publishedAt": "2026-12-06T05:00:38Z",
+      "puzzleUrl": "https://sudokupad.app/pflp5512sh",
+      "originalPuzzleUrl": "https://sudokupad.app/pflp5512sh",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=cVlPuQDcAuk"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "cVlPuQDcAuk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cVlPuQDcAuk/hqdefault.jpg",
+        "durationSeconds": 1249
+      }
+    },
     {
       "id": "lucians-place:71PytVN-3Oo:ldgh3h3kas",
       "sourceId": "lucians-place",
@@ -1253,7 +1359,8 @@
         "youtubeVideoId": "h1_YNVJ8a1w",
         "thumbnailUrl": "https://i.ytimg.com/vi/h1_YNVJ8a1w/hqdefault.jpg",
         "durationSeconds": 4334
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/pk72qqn9hy"
     },
     {
       "id": "cracking-the-cryptic:JlGCTO3p7A0:t35slg1dee",
@@ -1272,7 +1379,8 @@
         "youtubeVideoId": "JlGCTO3p7A0",
         "thumbnailUrl": "https://i.ytimg.com/vi/JlGCTO3p7A0/hqdefault.jpg",
         "durationSeconds": 4616
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/t35slg1dee"
     },
     {
       "id": "cracking-the-cryptic:N51b0Yr7oGk:vk2j4x4ynk",
@@ -1291,7 +1399,8 @@
         "youtubeVideoId": "N51b0Yr7oGk",
         "thumbnailUrl": "https://i.ytimg.com/vi/N51b0Yr7oGk/hqdefault.jpg",
         "durationSeconds": 2560
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/vk2j4x4ynk"
     },
     {
       "id": "lucians-place:gCyZQtijRNc:p1qvgbh40e",
@@ -1310,7 +1419,8 @@
         "youtubeVideoId": "gCyZQtijRNc",
         "thumbnailUrl": "https://i.ytimg.com/vi/gCyZQtijRNc/hqdefault.jpg",
         "durationSeconds": 468
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/p1qvgbh40e"
     },
     {
       "id": "cracking-the-cryptic:tLWSJG4PG84:fvdkiaq6vi",
@@ -1329,7 +1439,8 @@
         "youtubeVideoId": "tLWSJG4PG84",
         "thumbnailUrl": "https://i.ytimg.com/vi/tLWSJG4PG84/hqdefault.jpg",
         "durationSeconds": 2880
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/fvdkiaq6vi?setting-nogrid=true"
     },
     {
       "id": "cracking-the-cryptic:YOdiud-Tuuc:4i66q3kjp2",
@@ -1348,281 +1459,23 @@
         "youtubeVideoId": "YOdiud-Tuuc",
         "thumbnailUrl": "https://i.ytimg.com/vi/YOdiud-Tuuc/hqdefault.jpg",
         "durationSeconds": 2863
-      }
-    },
-    {
-      "id": "lucians-place:429w7ru80Mc:39ykgjrsu2",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 14 September 2026",
-      "publishedAt": "2026-09-15T04:00:24Z",
-      "puzzleUrl": "https://sudokupad.app/39ykgjrsu2",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=429w7ru80Mc"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "429w7ru80Mc",
-        "thumbnailUrl": "https://i.ytimg.com/vi/429w7ru80Mc/hqdefault.jpg",
-        "durationSeconds": 899
-      }
-    },
-    {
-      "id": "lucians-place:ErdoeN-3gr0:793r8qh8bu",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 13 September 2026",
-      "publishedAt": "2026-09-14T04:00:30Z",
-      "puzzleUrl": "https://sudokupad.app/793r8qh8bu",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=ErdoeN-3gr0"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "ErdoeN-3gr0",
-        "thumbnailUrl": "https://i.ytimg.com/vi/ErdoeN-3gr0/hqdefault.jpg",
-        "durationSeconds": 536
-      }
-    },
-    {
-      "id": "lucians-place:M7BPOmnP3oM:philip-newman/20260912-odd-even-v2",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 12 September 2026",
-      "publishedAt": "2026-09-13T04:00:38Z",
-      "puzzleUrl": "https://sudokupad.app/philip-newman/20260912-odd-even-v2",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=M7BPOmnP3oM"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "M7BPOmnP3oM",
-        "thumbnailUrl": "https://i.ytimg.com/vi/M7BPOmnP3oM/hqdefault.jpg",
-        "durationSeconds": 692
-      }
-    },
-    {
-      "id": "lucians-place:faSz36ptvhw:c76trf1jro",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 11 September 2026",
-      "publishedAt": "2026-09-12T04:00:27Z",
-      "puzzleUrl": "https://sudokupad.app/c76trf1jro",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=faSz36ptvhw"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "faSz36ptvhw",
-        "thumbnailUrl": "https://i.ytimg.com/vi/faSz36ptvhw/hqdefault.jpg",
-        "durationSeconds": 719
-      }
-    },
-    {
-      "id": "lucians-place:eJxJr0zRdco:v4j8756mj9",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 10 September 2026",
-      "publishedAt": "2026-09-11T04:00:24Z",
-      "puzzleUrl": "https://sudokupad.app/v4j8756mj9",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=eJxJr0zRdco"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "eJxJr0zRdco",
-        "thumbnailUrl": "https://i.ytimg.com/vi/eJxJr0zRdco/hqdefault.jpg",
-        "durationSeconds": 501
-      }
-    },
-    {
-      "id": "lucians-place:lw0RrnZk7D4:philip-newman/20260909-never-mind-the-date",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 9 September 2026",
-      "publishedAt": "2026-09-10T04:00:21Z",
-      "puzzleUrl": "https://sudokupad.app/philip-newman/20260909-never-mind-the-date",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=lw0RrnZk7D4"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "lw0RrnZk7D4",
-        "thumbnailUrl": "https://i.ytimg.com/vi/lw0RrnZk7D4/hqdefault.jpg",
-        "durationSeconds": 512
-      }
-    },
-    {
-      "id": "lucians-place:Gz1mVyN2WAQ:vpsrrz30sj",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 8 September 2026",
-      "publishedAt": "2026-09-09T04:00:15Z",
-      "puzzleUrl": "https://sudokupad.app/vpsrrz30sj",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=Gz1mVyN2WAQ"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "Gz1mVyN2WAQ",
-        "thumbnailUrl": "https://i.ytimg.com/vi/Gz1mVyN2WAQ/hqdefault.jpg",
-        "durationSeconds": 544
-      }
-    },
-    {
-      "id": "lucians-place:YSchreae38U:61g1tsg86k",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 7 September 2026",
-      "publishedAt": "2026-09-08T04:00:35Z",
-      "puzzleUrl": "https://sudokupad.app/61g1tsg86k",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=YSchreae38U"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "YSchreae38U",
-        "thumbnailUrl": "https://i.ytimg.com/vi/YSchreae38U/hqdefault.jpg",
-        "durationSeconds": 361
-      }
-    },
-    {
-      "id": "lucians-place:jRsXjv68Suo:philip-newman/20260906-diagonal-givens",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 6 September 2026",
-      "publishedAt": "2026-09-07T04:00:31Z",
-      "puzzleUrl": "https://sudokupad.app/philip-newman/20260906-diagonal-givens",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=jRsXjv68Suo"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "jRsXjv68Suo",
-        "thumbnailUrl": "https://i.ytimg.com/vi/jRsXjv68Suo/hqdefault.jpg",
-        "durationSeconds": 484
-      }
-    },
-    {
-      "id": "lucians-place:bmv8nErZ5AA:oah0vjdu1h",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 5 September 2026",
-      "publishedAt": "2026-09-06T04:00:40Z",
-      "puzzleUrl": "https://sudokupad.app/oah0vjdu1h",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=bmv8nErZ5AA"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "bmv8nErZ5AA",
-        "thumbnailUrl": "https://i.ytimg.com/vi/bmv8nErZ5AA/hqdefault.jpg",
-        "durationSeconds": 625
-      }
-    },
-    {
-      "id": "lucians-place:_mN2hd4XtCI:eeyhhtjyea",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 4 September 2026",
-      "publishedAt": "2026-09-05T04:00:30Z",
-      "puzzleUrl": "https://sudokupad.app/eeyhhtjyea",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=_mN2hd4XtCI"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "_mN2hd4XtCI",
-        "thumbnailUrl": "https://i.ytimg.com/vi/_mN2hd4XtCI/hqdefault.jpg",
-        "durationSeconds": 478
-      }
-    },
-    {
-      "id": "lucians-place:LsExIYsoWt8:ocgpwxpjdr",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 3 September 2026",
-      "publishedAt": "2026-09-04T04:00:02Z",
-      "puzzleUrl": "https://sudokupad.app/ocgpwxpjdr",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=LsExIYsoWt8"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "LsExIYsoWt8",
-        "thumbnailUrl": "https://i.ytimg.com/vi/LsExIYsoWt8/hqdefault.jpg",
-        "durationSeconds": 363
-      }
-    },
-    {
-      "id": "lucians-place:Fe7skrFP9q8:sn18q8ykhg",
-      "sourceId": "lucians-place",
-      "title": "Daily Sudoku - 2 September 2026",
-      "publishedAt": "2026-09-03T04:00:36Z",
-      "puzzleUrl": "https://sudokupad.app/sn18q8ykhg",
-      "links": [
-        {
-          "role": "walkthrough",
-          "mediaType": "video",
-          "url": "https://www.youtube.com/watch?v=Fe7skrFP9q8"
-        }
-      ],
-      "metadata": {
-        "youtubeVideoId": "Fe7skrFP9q8",
-        "thumbnailUrl": "https://i.ytimg.com/vi/Fe7skrFP9q8/hqdefault.jpg",
-        "durationSeconds": 432
-      }
+      },
+      "originalPuzzleUrl": "https://sudokupad.app/4i66q3kjp2"
     }
   ],
   "pendingVideoIds": [
-    "429w7ru80Mc",
     "71PytVN-3Oo",
-    "ErdoeN-3gr0",
-    "Fe7skrFP9q8",
-    "Gz1mVyN2WAQ",
     "JlGCTO3p7A0",
-    "LsExIYsoWt8",
-    "M7BPOmnP3oM",
     "N51b0Yr7oGk",
     "YOdiud-Tuuc",
-    "YSchreae38U",
     "YrJZmCMXWZE",
     "_7vUNhgHMvI",
-    "_mN2hd4XtCI",
-    "bmv8nErZ5AA",
-    "eJxJr0zRdco",
-    "faSz36ptvhw",
+    "cVlPuQDcAuk",
     "gCyZQtijRNc",
     "h1_YNVJ8a1w",
     "i2sE1KSYads",
-    "jRsXjv68Suo",
-    "lw0RrnZk7D4",
     "tLWSJG4PG84",
     "uBpUu2m1tIo"
   ],
-  "pendingVideoCount": 24
+  "pendingVideoCount": 12
 }
