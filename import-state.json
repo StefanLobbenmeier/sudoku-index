@@ -1,14 +1,14 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2025-11-11T01:24:00Z",
-      "unscannedVideosEstimate": 6909,
-      "pageToken": "EAAaH1BUOkNJNE1JaEF3TlRBeU9ETkVNRVl6UmtNd01EVkI",
-      "pageOffset": 1550
+      "before": "2025-10-12T01:24:00Z",
+      "unscannedVideosEstimate": 6808,
+      "pageToken": "EAAaH1BUOkNQSU1JaEJGTmpSQ1JqQXlORVUzTVRreE16bEM",
+      "pageOffset": 1650
     },
     "lucians-place": {
-      "before": "2025-11-11T01:24:00Z",
-      "unscannedVideosEstimate": 1144,
+      "before": "2025-10-12T01:24:00Z",
+      "unscannedVideosEstimate": 1113,
       "pageToken": "EAAaH1BUOkNONENJaEJCTkRRMU1Ua3dOVEpCT0VFMVFqVkI",
       "pageOffset": 350
     }
@@ -7047,9 +7047,616 @@
     "puzzles/bTZ5djZ6OXE4dA.json": {
       "rules": [],
       "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bG5ybHdmeWdzcA.json": {
+      "rules": [
+        "Renban"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NDU2ejZvZmxicQ.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/czl3NWN0ZXJiNA.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZTRpNGpicTYybQ.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bTZzdW5mZnM5dQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTEwOS16b2U.json": {
+      "rules": [
+        "GermanWhispers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MXBkenV2NDQ1aw.json": {
+      "rules": [
+        "XV",
+        "KillerCages",
+        "Palindromes",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Y2tpN3B2Yzd0cw.json": {
+      "rules": [
+        "Fog"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bDlzazZvYm16Mw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/a3ptc3JvZGJoNg.json": {
+      "rules": [
+        "GermanWhispers",
+        "KillerCages",
+        "Thermometers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZzdtdHZ1YTk5cQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/eHd0YWUzMHRsdw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/c3JsZWZ3cWhmbw.json": {
+      "rules": [
+        "GermanWhispers",
+        "Renban",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cXFmajU5YWtpbw.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Yjk5NWNpMThveQ.json": {
+      "rules": [
+        "Renban",
+        "Arrows",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTEwNi1zaW5jZXJlc3QtZm9ybQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/N2xzOTMwM25heA.json": {
+      "rules": [
+        "XV",
+        "KillerCages",
+        "Thermometers",
+        "RegionSumLines",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bGlwdDl5bjZyNA.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MGR5eHk0ZmN3Ng.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bHhsYTM3amUxNw.json": {
+      "rules": [
+        "GermanWhispers",
+        "Renban"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/a2J2MHM2NWhkNw.json": {
+      "rules": [
+        "KillerCages",
+        "Palindromes",
+        "Arrows",
+        "Kropki",
+        "LittleKiller"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/emVuMzQ2azZlaQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NTRxNW95ZGJiag.json": {
+      "rules": [
+        "Fog",
+        "KillerCages",
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NXV0OG91MXp1Mg.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTEwMy1pbnRlcmFjdGluZy1nYWxvcGtpcw.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZjRlN2pqb2FkMA.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Zjl3Y3Z0ZmxvMQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/dGE3YnpkbWMydA.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/YzJ5YzR1OXlsMQ.json": {
+      "rules": [
+        "Fog",
+        "Palindromes"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Y3VtN2twMDQ1dw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bWx3OG5wYmNucg.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Zm1jZHU5YnI1Zw.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bXZxb2pmd3E5YQ.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAzMS1oYWxsb3dlZW5wb21wb2Vu.json": {
+      "rules": [
+        "DutchWhispers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Zzk3bmZid3kzOQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/dm54cmx2aDA0Zg.json": {
+      "rules": [
+        "XV",
+        "KillerCages",
+        "Thermometers",
+        "Arrows",
+        "AntiKnight"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/OWdrNDRsOXc1eA.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MmZ3bnhudnJqbQ.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cHE2cnhwZ2pudA.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MTYzcjVpeXg2cw.json": {
+      "rules": [
+        "GermanWhispers",
+        "KillerCages",
+        "Thermometers",
+        "Arrows",
+        "Kropki",
+        "Quadruples"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bWx0NGw2emNhaw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bWptYWt5Y3hreg.json": {
+      "rules": [
+        "Skyscrapers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/YnI0azZnZHB6eg.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cW5kY2p5c2k0Mw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAyOC13aWxsLWl0LWdhcw.json": {
+      "rules": [
+        "XV"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Z3o4bWZtMHIzYQ.json": {
+      "rules": [
+        "DutchWhispers",
+        "KillerCages",
+        "Thermometers",
+        "RegionSumLines",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/dXJvb3VlZXV0Zw.json": {
+      "rules": [
+        "KillerCages",
+        "Renban"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/em52b3FkNGFwaw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/d2Z0eWRnaHZ5Ng.json": {
+      "rules": [
+        "KillerCages",
+        "Renban",
+        "Palindromes",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Mjd2MWx2MjRjMw.json": {
+      "rules": [
+        "KillerCages",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/empwcDE0ZzJwcA.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bjhnZXp2dGF0NQ.json": {
+      "rules": [
+        "GermanWhispers",
+        "Thermometers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/eXR0cmlvL3NhbWUtc3VtLWVudHJvcGljLWxvb3A.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAyNS1saW5lLW9mLXN1Y2Nlc3Npb24.json": {
+      "rules": [
+        "Kropki",
+        "AntiKing"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/a3FiZzdxZ3ppMA.json": {
+      "rules": [
+        "XV",
+        "KillerCages",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/emV1OTYwbG45Mg.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Mm1lMGY3dzJ0bA.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/dnFlazB6enFmcg.json": {
+      "rules": [
+        "Kropki",
+        "AntiKnight"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/d3V0N29yc3E4Yg.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/YmQwcDVra3V4dA.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NHAzM3VrcTNrZA.json": {
+      "rules": [
+        "GermanWhispers",
+        "Thermometers",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Y241aDZjMzRtbw.json": {
+      "rules": [
+        "Fog",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAyMi1jdWJpc3QtcGhhc2U.json": {
+      "rules": [
+        "GermanWhispers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/amFtZXMtc2luY2xhaXIvZG91YmxlLWVudGVuZHJl.json": {
+      "rules": [
+        "GermanWhispers",
+        "KillerCages",
+        "Renban",
+        "RegionSumLines",
+        "Arrows",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cXg2cjB2OXA0Zg.json": {
+      "rules": [
+        "RegionSumLines",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZGkybmtiYmJ0Mg.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGRuYzBja3Y4Nw.json": {
+      "rules": [
+        "XV",
+        "GermanWhispers",
+        "DutchWhispers",
+        "KillerCages",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZXkzdHFvYXkzag.json": {
+      "rules": [
+        "Fog"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/anl6dTFkOXc5cQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/aTNhNzh0cDM4Ng.json": {
+      "rules": [
+        "Fog",
+        "XV",
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZzI0OHFpNWc2ZA.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAxOS1jaGVzczcyOQ.json": {
+      "rules": [
+        "AntiKing"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cjN6ZHZ0cDlzdA.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bW00YjJ3MWE2NQ.json": {
+      "rules": [
+        "Fog",
+        "Palindromes",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/OWd0N2hkNG04bg.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NGkwbXZpd2RuZQ.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/NmhjM2Y5aGJxdQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/amZxeHJuZGxzMQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MncyNzQyMDJ4Nw.json": {
+      "rules": [
+        "Thermometers"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/czM0eTA1ajNjeg.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAxNi1jb25zZm91bmRlZA.json": {
+      "rules": [
+        "Renban"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZXJpbi10b2xlci9yZWdpb24tc3VtbWFyeQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bjE5N3Rka28xYw.json": {
+      "rules": [
+        "KillerCages"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZzQ5dGEzamN1Nw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/eG9ubHc2cGRqNw.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/eTlyZHk3NXNtdw.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bmFuMnh6d21ucQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/N3YxejVpdWVsbw.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bnc5NnplZTR4aw.json": {
+      "rules": [
+        "Fog",
+        "KillerCages",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/Z3p1cW83bnpnMQ.json": {
+      "rules": [
+        "Fog",
+        "KillerCages",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI1MTAxMy1zdW1yb3VuZGVk.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/OXN4ZTdxODFyYg.json": {
+      "rules": [
+        "KillerCages",
+        "RegionSumLines",
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/MjAwNGZwNmEwcg.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/ZTF2NnJvZWM4NQ.json": {
+      "rules": [],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/N3VkenoyYnBnOA.json": {
+      "rules": [
+        "Arrows"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bnFkZjRlZ3JsbA.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
+    },
+    "puzzles/bjN3bW5vOGc2cA.json": {
+      "rules": [
+        "Diagonal"
+      ],
+      "version": "f59149c5b51960fd555f0493cc0e759922894344f05a1181e4c9b07d4d67e965"
     }
   },
   "pendingEntries": [
+    {
+      "id": "cracking-the-cryptic:8eahNI4J_AE:456z6oflbq",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Human Lie Detector Has To Work Overtime!!",
+      "publishedAt": "2026-12-09T20:30:05Z",
+      "puzzleUrl": "https://sudokupad.app/456z6oflbq",
+      "originalPuzzleUrl": "https://sudokupad.app/456z6oflbq",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=8eahNI4J_AE"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "8eahNI4J_AE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8eahNI4J_AE/hqdefault.jpg",
+        "durationSeconds": 6378
+      }
+    },
     {
       "id": "lucians-place:RN7BAx6kedI:q101ofuyve",
       "sourceId": "lucians-place",
@@ -8169,6 +8776,66 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/yOLBEs7SmYc/hqdefault.jpg",
         "durationSeconds": 5265
       }
+    },
+    {
+      "id": "cracking-the-cryptic:hoWFAOK9W1M:f4e7jjoad0",
+      "sourceId": "cracking-the-cryptic",
+      "title": "This Really is Twisted",
+      "publishedAt": "2025-11-03T23:00:56Z",
+      "puzzleUrl": "https://sudokupad.app/f4e7jjoad0",
+      "originalPuzzleUrl": "https://sudokupad.app/f4e7jjoad0",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=hoWFAOK9W1M"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "hoWFAOK9W1M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hoWFAOK9W1M/hqdefault.jpg",
+        "durationSeconds": 2562
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:JVwFPcZl1Ck:r3zdvtp9st",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Phenomenal Sandwich Sudoku!",
+      "publishedAt": "2025-10-19T22:00:32Z",
+      "puzzleUrl": "https://sudokupad.app/r3zdvtp9st",
+      "originalPuzzleUrl": "https://sudokupad.app/r3zdvtp9st",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=JVwFPcZl1Ck"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "JVwFPcZl1Ck",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JVwFPcZl1Ck/hqdefault.jpg",
+        "durationSeconds": 2696
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:RsB7oI6GBVc:7v1z5iuelo",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Double Sandwich Sudoku",
+      "publishedAt": "2025-10-14T22:00:38Z",
+      "puzzleUrl": "https://sudokupad.app/7v1z5iuelo",
+      "originalPuzzleUrl": "https://sudokupad.app/7v1z5iuelo",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=RsB7oI6GBVc"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "RsB7oI6GBVc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RsB7oI6GBVc/hqdefault.jpg",
+        "durationSeconds": 2838
+      }
     }
   ],
   "pendingVideoIds": [
@@ -8181,10 +8848,12 @@
     "45Z9orwXz7I",
     "71PytVN-3Oo",
     "8L4ffie834I",
+    "8eahNI4J_AE",
     "AzsU3yIJwQ4",
     "BbrTklFUxpI",
     "DQBFJkGqYgo",
     "FR1rCkMUgZk",
+    "JVwFPcZl1Ck",
     "JXd8YgWYFFw",
     "JlGCTO3p7A0",
     "KHdeWqS_XPk",
@@ -8195,6 +8864,7 @@
     "NRFfM16q7MY",
     "OFuVsaFv1ZE",
     "RN7BAx6kedI",
+    "RsB7oI6GBVc",
     "UrvJfgNLNDc",
     "V7jdl8Va_10",
     "VB-HhX_BClY",
@@ -8210,6 +8880,7 @@
     "fW6SNpr_2Gk",
     "gCyZQtijRNc",
     "h1_YNVJ8a1w",
+    "hoWFAOK9W1M",
     "i28jeABUr_g",
     "i2sE1KSYads",
     "izvJhyG8ZN8",
@@ -8229,5 +8900,5 @@
     "zKRn5WbmedA",
     "zbVTcjsWvAc"
   ],
-  "pendingVideoCount": 56
+  "pendingVideoCount": 60
 }
