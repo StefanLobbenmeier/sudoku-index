@@ -1,16 +1,16 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2023-10-23T01:24:00Z",
-      "unscannedVideosEstimate": 4457,
-      "pageToken": "EAAaH1BUOkNOSWZJaEE0UlVWRFJFTXhOMFE0UmtZME56ZzE",
-      "pageOffset": 4050
+      "before": "2023-09-23T01:24:00Z",
+      "unscannedVideosEstimate": 4359,
+      "pageToken": "EAAaH1BUOkNMWWdJaEJCTURSRk1qYzRSRVV5TWpBeVFqTTA",
+      "pageOffset": 4150
     },
     "lucians-place": {
-      "before": "2023-10-23T01:24:00Z",
-      "unscannedVideosEstimate": 169,
-      "pageToken": "EAAaH1BUOkNKUUtJaEEzT1VaRVFVRTFSa1pEUlRRNVF6ZEI",
-      "pageOffset": 1300
+      "before": "2023-09-23T01:24:00Z",
+      "unscannedVideosEstimate": 126,
+      "pageToken": "EAAaH1BUOkNNWUtJaEJHTTBVM01qZ3pRamd5UXpNek4wTkI",
+      "pageOffset": 1350
     }
   },
   "puzzles": {
@@ -20205,6 +20205,36 @@
     "puzzles/cWNnZnJ1aW9udw.json": {
       "rules": [],
       "version": "bc387ee98af33a0c2314b9802b4a0264e7b0e1ebecd81b2d6424efddd7f26e40"
+    },
+    "puzzles/UmJiTWJqSDZySA.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "bc387ee98af33a0c2314b9802b4a0264e7b0e1ebecd81b2d6424efddd7f26e40"
+    },
+    "puzzles/dXk1ZWZxc251cw.json": {
+      "rules": [
+        "Thermometers"
+      ],
+      "version": "bc387ee98af33a0c2314b9802b4a0264e7b0e1ebecd81b2d6424efddd7f26e40"
+    },
+    "puzzles/MWMxaTZjZjR3dQ.json": {
+      "rules": [
+        "Fog",
+        "Arrows",
+        "Kropki"
+      ],
+      "version": "bc387ee98af33a0c2314b9802b4a0264e7b0e1ebecd81b2d6424efddd7f26e40"
+    },
+    "puzzles/NTg4c3U4Z2F1Yg.json": {
+      "rules": [
+        "Fog",
+        "KillerCages",
+        "Arrows"
+      ],
+      "version": "bc387ee98af33a0c2314b9802b4a0264e7b0e1ebecd81b2d6424efddd7f26e40"
+    },
+    "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
+      "lastAttempt": "2026-12-18T12:40:02Z",
+      "error": "HTTP Error 404: Not Found"
     }
   },
   "pendingEntries": [
@@ -24067,6 +24097,46 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/VS4C_fRoYHQ/hqdefault.jpg",
         "durationSeconds": 721
       }
+    },
+    {
+      "id": "cracking-the-cryptic:CHwIp3WI_lQ:RbbMbjH6rH",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Can You Solve These 5 Simple Equations?",
+      "publishedAt": "2023-10-15T19:30:00Z",
+      "puzzleUrl": "https://sudokupad.app/RbbMbjH6rH",
+      "originalPuzzleUrl": "https://sudokupad.app/RbbMbjH6rH",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=CHwIp3WI_lQ"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "CHwIp3WI_lQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CHwIp3WI_lQ/hqdefault.jpg",
+        "durationSeconds": 1414
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:ORnYYF_vijM:sudoku/6ddFPmQgFn",
+      "sourceId": "cracking-the-cryptic",
+      "title": "New Great Tricks in Variant Sudoku",
+      "publishedAt": "2023-09-25T22:00:11Z",
+      "puzzleUrl": "https://sudokupad.app/sudoku/6ddFPmQgFn",
+      "originalPuzzleUrl": "https://sudokupad.app/sudoku/6ddFPmQgFn",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=ORnYYF_vijM"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "ORnYYF_vijM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ORnYYF_vijM/hqdefault.jpg",
+        "durationSeconds": 3680
+      }
     }
   ],
   "pendingVideoIds": [
@@ -24104,6 +24174,7 @@
     "BbrTklFUxpI",
     "Bv7cGJW1d1c",
     "CG5IcxFGBSg",
+    "CHwIp3WI_lQ",
     "C__QLtgT2_Q",
     "DQBFJkGqYgo",
     "DaF0fTnmftg",
@@ -24150,6 +24221,7 @@
     "O-UtNTrLatQ",
     "O63a-Mn3ayg",
     "OFuVsaFv1ZE",
+    "ORnYYF_vijM",
     "P9VVuaLvtDg",
     "QYjM2g-wyS0",
     "RN7BAx6kedI",
@@ -24259,5 +24331,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 188
+  "pendingVideoCount": 190
 }
