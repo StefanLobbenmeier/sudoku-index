@@ -1,13 +1,13 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2023-05-26T01:24:00Z",
-      "unscannedVideosEstimate": 3978,
-      "pageToken": "EAAaH1BUOkNNWWpJaEF4TlRNeFJUTTVSREV6TVVRNE9UVTA",
-      "pageOffset": 4550
+      "before": "2023-04-26T01:24:00Z",
+      "unscannedVideosEstimate": 3884,
+      "pageToken": "EAAaH1BUOkNQZ2pJaEExTVVFek9EbEZRelZDTURBek1Ua3k",
+      "pageOffset": 4600
     },
     "lucians-place": {
-      "before": "2023-05-26T01:24:00Z",
+      "before": "2023-04-26T01:24:00Z",
       "unscannedVideosEstimate": 3,
       "pageToken": "EAAaH1BUOkNOd0xJaEF6TURaRVJUZzJSVFV5UVRWR01FSTM",
       "pageOffset": 1500
@@ -20233,7 +20233,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-19T11:59:21Z",
+      "lastAttempt": "2026-12-19T17:00:13Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20257,6 +20257,10 @@
     "puzzles/ZjRrdTVndnBsdA.json": {
       "rules": [],
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
+      "lastAttempt": "2026-12-19T17:00:13Z",
+      "error": "HTTP Error 404: Not Found"
     }
   },
   "pendingEntries": [
@@ -24159,9 +24163,230 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/ORnYYF_vijM/hqdefault.jpg",
         "durationSeconds": 3680
       }
+    },
+    {
+      "id": "cracking-the-cryptic:heE8uyToD9U:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "How Hard Is It To Add Up To 10?",
+      "publishedAt": "2023-05-23T19:30:02Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=heE8uyToD9U"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "heE8uyToD9U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/heE8uyToD9U/hqdefault.jpg",
+        "durationSeconds": 6141
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:BF-881KyY88:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "A Puzzle Need Not Be Difficult To Be Awesome!",
+      "publishedAt": "2023-05-22T19:30:00Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=BF-881KyY88"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "BF-881KyY88",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BF-881KyY88/hqdefault.jpg",
+        "durationSeconds": 1908
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:x7-UICHiCd4:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Sudoku With Only 10 Given Digits",
+      "publishedAt": "2023-05-21T19:30:03Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=x7-UICHiCd4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "x7-UICHiCd4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/x7-UICHiCd4/hqdefault.jpg",
+        "durationSeconds": 1714
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:-Z1YhoTS4Y4:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Simplest Ruleset In Sudoku",
+      "publishedAt": "2023-05-20T19:30:00Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=-Z1YhoTS4Y4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "-Z1YhoTS4Y4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-Z1YhoTS4Y4/hqdefault.jpg",
+        "durationSeconds": 3776
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:JNqUmzOVvOc:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Schr\u00f6dinger Ruleset",
+      "publishedAt": "2023-05-19T21:00:07Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=JNqUmzOVvOc"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "JNqUmzOVvOc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JNqUmzOVvOc/hqdefault.jpg",
+        "durationSeconds": 4246
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:CEhHEyD4Gjs:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Simon & Mark Solve Sudoku Together!",
+      "publishedAt": "2023-05-18T19:30:01Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=CEhHEyD4Gjs"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "CEhHEyD4Gjs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CEhHEyD4Gjs/hqdefault.jpg",
+        "durationSeconds": 4471
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:G9H-K4ScuA8:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Tardis Sudoku",
+      "publishedAt": "2023-05-17T19:30:01Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=G9H-K4ScuA8"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "G9H-K4ScuA8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/G9H-K4ScuA8/hqdefault.jpg",
+        "durationSeconds": 2374
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:4OPl5u1ubZo:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "A (Sling)Shot In The Dark",
+      "publishedAt": "2023-05-16T19:30:00Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=4OPl5u1ubZo"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "4OPl5u1ubZo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4OPl5u1ubZo/hqdefault.jpg",
+        "durationSeconds": 2662
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:GgNUFGVJxtk:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "If You Watch One Video This Month...",
+      "publishedAt": "2023-05-15T19:37:55Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=GgNUFGVJxtk"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "GgNUFGVJxtk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GgNUFGVJxtk/hqdefault.jpg",
+        "durationSeconds": 4382
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:ERjgMK0XNUY:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Sudoku Revolution Is HERE",
+      "publishedAt": "2023-05-14T19:30:02Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=ERjgMK0XNUY"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "ERjgMK0XNUY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ERjgMK0XNUY/hqdefault.jpg",
+        "durationSeconds": 2909
+      }
+    },
+    {
+      "id": "cracking-the-cryptic:MaupbZlHQqM:counterstats.html",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The In(cr)edible Chinese Takeaway",
+      "publishedAt": "2023-05-13T19:30:01Z",
+      "puzzleUrl": "https://sudokupad.app/counterstats.html",
+      "originalPuzzleUrl": "https://sudokupad.app/counterstats.html",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=MaupbZlHQqM"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "MaupbZlHQqM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MaupbZlHQqM/hqdefault.jpg",
+        "durationSeconds": 4673
+      }
     }
   ],
   "pendingVideoIds": [
+    "-Z1YhoTS4Y4",
     "01mr-g5G5co",
     "0DAobcSV_78",
     "0H8aV33I3ZM",
@@ -24178,6 +24403,7 @@
     "3qJu_cp1gVE",
     "44nj7guMdHw",
     "45Z9orwXz7I",
+    "4OPl5u1ubZo",
     "4Tu-ZcWH8to",
     "520gVOENsqU",
     "5E1_idcPU9w",
@@ -24193,8 +24419,10 @@
     "9lPqs0Yn-6k",
     "AzsU3yIJwQ4",
     "BEbVKbSyZK0",
+    "BF-881KyY88",
     "BbrTklFUxpI",
     "Bv7cGJW1d1c",
+    "CEhHEyD4Gjs",
     "CG5IcxFGBSg",
     "CHwIp3WI_lQ",
     "C__QLtgT2_Q",
@@ -24203,16 +24431,20 @@
     "DjqVwTTzVvU",
     "DqQd8At7xds",
     "DrXD_yIW3ok",
+    "ERjgMK0XNUY",
     "EfEut3QB1x0",
     "F59dJsEWZz4",
     "FR1rCkMUgZk",
+    "G9H-K4ScuA8",
     "GNu0MnrAtAA",
+    "GgNUFGVJxtk",
     "HAaPG4Qxu9w",
     "HYq6jNh7WAk",
     "HdjejQHC3sA",
     "Hytw149htZY",
     "J5F5R-7mz1U",
     "JNCjBkK06XQ",
+    "JNqUmzOVvOc",
     "JOM2I34cuCI",
     "JURJn6o9qjo",
     "JVwFPcZl1Ck",
@@ -24233,6 +24465,7 @@
     "Lqe4GWBGxZU",
     "LwzoG4UsJA0",
     "MIxzzTR_QhI",
+    "MaupbZlHQqM",
     "Mmqj6VpIxGU",
     "N51b0Yr7oGk",
     "NEHtRZBNU28",
@@ -24293,6 +24526,7 @@
     "gCyZQtijRNc",
     "h1_YNVJ8a1w",
     "hKIawQBnvPA",
+    "heE8uyToD9U",
     "hoWFAOK9W1M",
     "i28jeABUr_g",
     "i2sE1KSYads",
@@ -24345,6 +24579,7 @@
     "v_uoAIwOFpI",
     "viAyFKkcGVE",
     "wYVBxIq7Qdw",
+    "x7-UICHiCd4",
     "xyO6aLa1nz0",
     "yOLBEs7SmYc",
     "zJdyKjsliGI",
@@ -24353,5 +24588,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 190
+  "pendingVideoCount": 201
 }
