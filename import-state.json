@@ -1,13 +1,13 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2023-04-26T01:24:00Z",
-      "unscannedVideosEstimate": 3884,
-      "pageToken": "EAAaH1BUOkNQZ2pJaEExTVVFek9EbEZRelZDTURBek1Ua3k",
-      "pageOffset": 4600
+      "before": "2023-03-27T01:24:00Z",
+      "unscannedVideosEstimate": 3789,
+      "pageToken": "EAAaH1BUOkNOd2tJaEJCUWtZNVFqY3pNRE5ETjBGR01qQTQ",
+      "pageOffset": 4700
     },
     "lucians-place": {
-      "before": "2023-04-26T01:24:00Z",
+      "before": "2023-03-27T01:24:00Z",
       "unscannedVideosEstimate": 3,
       "pageToken": "EAAaH1BUOkNOd0xJaEF6TURaRVJUZzJSVFV5UVRWR01FSTM",
       "pageOffset": 1500
@@ -20233,7 +20233,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-19T17:00:13Z",
+      "lastAttempt": "2026-12-19T21:14:26Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20259,11 +20259,47 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-19T17:00:13Z",
+      "lastAttempt": "2026-12-19T21:14:26Z",
       "error": "HTTP Error 404: Not Found"
+    },
+    "puzzles/bjJyMGUwMDQwaw.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/ZW5kZWF2b3ItYnJlbXN0ZXI.json": {
+      "rules": [
+        "Fog",
+        "KillerCages",
+        "Quadruples"
+      ],
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/VGV0cmlzU3Vkb2t1VHJldm9yTmljaG9sYXM.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     }
   },
   "pendingEntries": [
+    {
+      "id": "cracking-the-cryptic:svDwNW6YuMo:n2r0e0040k",
+      "sourceId": "cracking-the-cryptic",
+      "title": "The Perfect Pencil Puzzle",
+      "publishedAt": "2026-12-19T20:30:15Z",
+      "puzzleUrl": "https://sudokupad.app/n2r0e0040k",
+      "originalPuzzleUrl": "https://sudokupad.app/n2r0e0040k",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=svDwNW6YuMo"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "svDwNW6YuMo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/svDwNW6YuMo/hqdefault.jpg",
+        "durationSeconds": 3090
+      }
+    },
     {
       "id": "lucians-place:dZoUtmS62FE:rwp6r2jogr",
       "sourceId": "lucians-place",
@@ -24383,6 +24419,26 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/MaupbZlHQqM/hqdefault.jpg",
         "durationSeconds": 4673
       }
+    },
+    {
+      "id": "cracking-the-cryptic:OMckAiO5_Fk:TetrisSudokuTrevorNicholas",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Tetris Sudoku Is An Absolute Blast!",
+      "publishedAt": "2023-04-02T19:30:02Z",
+      "puzzleUrl": "https://sudokupad.app/TetrisSudokuTrevorNicholas",
+      "originalPuzzleUrl": "https://sudokupad.app/TetrisSudokuTrevorNicholas?setting-conflictchecker=0",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=OMckAiO5_Fk"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "OMckAiO5_Fk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/OMckAiO5_Fk/hqdefault.jpg",
+        "durationSeconds": 3002
+      }
     }
   ],
   "pendingVideoIds": [
@@ -24476,6 +24532,7 @@
     "O-UtNTrLatQ",
     "O63a-Mn3ayg",
     "OFuVsaFv1ZE",
+    "OMckAiO5_Fk",
     "ORnYYF_vijM",
     "P9VVuaLvtDg",
     "QYjM2g-wyS0",
@@ -24565,6 +24622,7 @@
     "rLdj0JKPSGg",
     "sJwCehrHd3A",
     "ssgRK-n7ZeI",
+    "svDwNW6YuMo",
     "tLWSJG4PG84",
     "tO1DLtVbC7I",
     "tnyjvadbhMI",
@@ -24588,5 +24646,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 201
+  "pendingVideoCount": 203
 }
