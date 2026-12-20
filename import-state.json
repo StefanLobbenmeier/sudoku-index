@@ -1,16 +1,15 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2023-03-27T01:24:00Z",
-      "unscannedVideosEstimate": 3789,
-      "pageToken": "EAAaH1BUOkNOd2tJaEJCUWtZNVFqY3pNRE5ETjBGR01qQTQ",
-      "pageOffset": 4700
+      "before": "2023-02-25T01:24:00Z",
+      "unscannedVideosEstimate": 3695,
+      "pageToken": "EAAaH1BUOkNNQWxJaEF5UWtVM09EbEZORFV5TnpaRFJEUXg",
+      "pageOffset": 4800
     },
     "lucians-place": {
-      "before": "2023-03-27T01:24:00Z",
-      "unscannedVideosEstimate": 3,
-      "pageToken": "EAAaH1BUOkNOd0xJaEF6TURaRVJUZzJSVFV5UVRWR01FSTM",
-      "pageOffset": 1500
+      "before": "2023-02-25T01:24:00Z",
+      "complete": true,
+      "unscannedVideosEstimate": 0
     }
   },
   "puzzles": {
@@ -20233,7 +20232,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-19T21:14:26Z",
+      "lastAttempt": "2026-12-20T04:55:59Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20259,7 +20258,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-19T21:14:26Z",
+      "lastAttempt": "2026-12-20T04:55:59Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20276,6 +20275,13 @@
     },
     "puzzles/VGV0cmlzU3Vkb2t1VHJldm9yTmljaG9sYXM.json": {
       "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/ZG1vNnFrNDhuaw.json": {
+      "rules": [
+        "Thermometers",
+        "Kropki"
+      ],
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     }
   },
