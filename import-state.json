@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2022-12-27T01:24:00Z",
-      "unscannedVideosEstimate": 3500,
-      "pageToken": "EAAaH1BUOkNJZ25JaEJGUVRRNE1qUTRNVFJGUVRnek5EUkQ",
-      "pageOffset": 5000
+      "before": "2022-11-27T01:24:00Z",
+      "unscannedVideosEstimate": 3408,
+      "pageToken": "EAAaH1BUOkNPd25JaEJCTkVZNE5rRkdSVE5GUWtOQ056SXc",
+      "pageOffset": 5100
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-20T17:18:27Z",
+      "lastAttempt": "2026-12-20T21:33:53Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-20T17:18:27Z",
+      "lastAttempt": "2026-12-20T21:33:53Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20288,6 +20288,17 @@
       "rules": [
         "Arrows"
       ],
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/NmMxNGszbzdyMg.json": {
+      "rules": [
+        "Arrows",
+        "Kropki"
+      ],
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/NkZtZ0hIZHRxQg.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     }
   },
@@ -24451,6 +24462,26 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/OMckAiO5_Fk/hqdefault.jpg",
         "durationSeconds": 3002
       }
+    },
+    {
+      "id": "cracking-the-cryptic:3Kxqf8xbT_I:6FmgHHdtqB",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Just How Clever Is Mark Goodliffe?",
+      "publishedAt": "2022-11-27T10:00:01Z",
+      "puzzleUrl": "https://sudokupad.app/6FmgHHdtqB",
+      "originalPuzzleUrl": "https://sudokupad.app/6FmgHHdtqB",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=3Kxqf8xbT_I"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "3Kxqf8xbT_I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3Kxqf8xbT_I/hqdefault.jpg",
+        "durationSeconds": 2513
+      }
     }
   ],
   "pendingVideoIds": [
@@ -24468,6 +24499,7 @@
     "29SR6m_ILSY",
     "2N_lg0AbYw8",
     "33vSAyF-adI",
+    "3Kxqf8xbT_I",
     "3qJu_cp1gVE",
     "44nj7guMdHw",
     "45Z9orwXz7I",
@@ -24658,5 +24690,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 203
+  "pendingVideoCount": 204
 }
