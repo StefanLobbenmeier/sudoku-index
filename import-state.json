@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2022-11-27T01:24:00Z",
-      "unscannedVideosEstimate": 3408,
-      "pageToken": "EAAaH1BUOkNPd25JaEJCTkVZNE5rRkdSVE5GUWtOQ056SXc",
-      "pageOffset": 5100
+      "before": "2022-10-28T01:24:00Z",
+      "unscannedVideosEstimate": 3312,
+      "pageToken": "EAAaH1BUOkNOQW9JaEJHTURORU9UUTJRVUpCTlVNM05USkI",
+      "pageOffset": 5200
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-20T21:33:53Z",
+      "lastAttempt": "2026-12-21T05:34:18Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-20T21:33:53Z",
+      "lastAttempt": "2026-12-21T05:34:18Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20300,9 +20300,44 @@
     "puzzles/NkZtZ0hIZHRxQg.json": {
       "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
       "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/OW9idG4zNmpncg.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
+    },
+    "puzzles/azF0M3J5bjZsMg.json": {
+      "rules": [
+        "XV",
+        "GermanWhispers",
+        "KillerCages",
+        "Arrows",
+        "Kropki",
+        "Quadruples"
+      ],
+      "version": "0f9234bf83d5ddff5f7c2751fca0ac080224d9dfe89f5aa2fb312cd50ebd9170"
     }
   },
   "pendingEntries": [
+    {
+      "id": "lucians-place:aKhsmOZrnkQ:9obtn36jgr",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 20 December 2026",
+      "publishedAt": "2026-12-21T05:00:33Z",
+      "puzzleUrl": "https://sudokupad.app/9obtn36jgr",
+      "originalPuzzleUrl": "https://sudokupad.app/9obtn36jgr",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=aKhsmOZrnkQ"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "aKhsmOZrnkQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aKhsmOZrnkQ/hqdefault.jpg",
+        "durationSeconds": 1156
+      }
+    },
     {
       "id": "cracking-the-cryptic:svDwNW6YuMo:n2r0e0040k",
       "sourceId": "cracking-the-cryptic",
@@ -24482,6 +24517,26 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/3Kxqf8xbT_I/hqdefault.jpg",
         "durationSeconds": 2513
       }
+    },
+    {
+      "id": "cracking-the-cryptic:7pjlPuRg3NI:6FmgHHdtqB",
+      "sourceId": "cracking-the-cryptic",
+      "title": "How To Tell If Someone Is Lying",
+      "publishedAt": "2022-11-26T20:30:02Z",
+      "puzzleUrl": "https://sudokupad.app/6FmgHHdtqB",
+      "originalPuzzleUrl": "https://sudokupad.app/6FmgHHdtqB",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=7pjlPuRg3NI"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "7pjlPuRg3NI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/7pjlPuRg3NI/hqdefault.jpg",
+        "durationSeconds": 2049
+      }
     }
   ],
   "pendingVideoIds": [
@@ -24512,6 +24567,7 @@
     "75Ht8YUekbE",
     "7EPoW2vlBTo",
     "7NwFOyzwo7A",
+    "7pjlPuRg3NI",
     "86aJAHSKOCo",
     "8L4ffie834I",
     "8eahNI4J_AE",
@@ -24611,6 +24667,7 @@
     "_7vUNhgHMvI",
     "aCEXiE9tYGg",
     "aJ_L5joCgcg",
+    "aKhsmOZrnkQ",
     "al5r5VhjyP8",
     "b1zwiUwWJQw",
     "bC9kxrikDF4",
@@ -24690,5 +24747,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 204
+  "pendingVideoCount": 206
 }
