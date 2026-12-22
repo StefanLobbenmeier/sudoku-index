@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2022-07-30T01:24:00Z",
-      "unscannedVideosEstimate": 3021,
-      "pageToken": "EAAaH1BUOkNQd3FJaEJHTlRVek1ESkVRelpCUVVOQ04wSTU",
-      "pageOffset": 5500
+      "before": "2022-06-30T01:24:00Z",
+      "unscannedVideosEstimate": 2920,
+      "pageToken": "EAAaH1BUOkNPQXJJaEJFT0RFd1JrRXpPRUl4UlRaRU9UWXo",
+      "pageOffset": 5600
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-21T15:10:19Z",
+      "lastAttempt": "2026-12-22T00:30:56Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-21T15:10:19Z",
+      "lastAttempt": "2026-12-22T00:30:56Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20319,9 +20319,39 @@
     "puzzles/SHA5N2gyRnRCNA.json": {
       "rules": [],
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/YjlwZTExcDY1bg.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/NXFkNjN3ZGZ1OQ.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     }
   },
   "pendingEntries": [
+    {
+      "id": "cracking-the-cryptic:xXjRqJmWoYg:b9pe11p65n",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Rhomboid Chaos",
+      "publishedAt": "2026-12-21T23:00:40Z",
+      "puzzleUrl": "https://sudokupad.app/b9pe11p65n",
+      "originalPuzzleUrl": "https://sudokupad.app/b9pe11p65n",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=xXjRqJmWoYg"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "xXjRqJmWoYg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xXjRqJmWoYg/hqdefault.jpg",
+        "durationSeconds": 3259
+      }
+    },
     {
       "id": "lucians-place:aKhsmOZrnkQ:9obtn36jgr",
       "sourceId": "lucians-place",
@@ -24743,6 +24773,7 @@
     "viAyFKkcGVE",
     "wYVBxIq7Qdw",
     "x7-UICHiCd4",
+    "xXjRqJmWoYg",
     "xyO6aLa1nz0",
     "yOLBEs7SmYc",
     "zJdyKjsliGI",
@@ -24751,5 +24782,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 206
+  "pendingVideoCount": 207
 }
