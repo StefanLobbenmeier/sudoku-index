@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2022-05-01T01:24:00Z",
-      "unscannedVideosEstimate": 2698,
-      "pageToken": "EAAaH1BUOkNLZ3RJaEF3TnpCQ056TkZOMEUxTmpJNU5FRkU",
-      "pageOffset": 5800
+      "before": "2022-04-01T01:24:00Z",
+      "unscannedVideosEstimate": 2602,
+      "pageToken": "EAAaH1BUOkNJd3VJaEJCT0VWRU1rSXdNakUyUVVJM01FSTQ",
+      "pageOffset": 5900
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-22T23:02:57Z",
+      "lastAttempt": "2026-12-23T05:57:43Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-22T23:02:57Z",
+      "lastAttempt": "2026-12-23T05:57:43Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20350,6 +20350,17 @@
     },
     "puzzles/MG05ZWI4cXJnZg.json": {
       "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/cW80a2JjZHd3ZA.json": {
+      "rules": [],
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/YWlqNW1qdzMwdQ.json": {
+      "rules": [
+        "Arrows",
+        "Kropki"
+      ],
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     }
   },
