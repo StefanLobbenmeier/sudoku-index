@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2022-01-31T01:24:00Z",
-      "unscannedVideosEstimate": 2438,
-      "pageToken": "EAAaH1BUOkNOUXZJaEJET0RCRE1ERTRSVEpHTmpoR05EZ3k",
-      "pageOffset": 6100
+      "before": "2022-01-01T01:24:00Z",
+      "unscannedVideosEstimate": 2373,
+      "pageToken": "EAAaH1BUOkNJWXdJaEJDUkVGQk5UbERRMFZEUkRaRE1qWkY",
+      "pageOffset": 6150
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-23T22:53:43Z",
+      "lastAttempt": "2026-12-24T05:59:18Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-23T22:53:43Z",
+      "lastAttempt": "2026-12-24T05:59:18Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20368,9 +20368,37 @@
         "Kropki"
       ],
       "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/ZXIyNW51aTAwbQ.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
+    },
+    "puzzles/MW00bGd4aG1hcQ.json": {
+      "rules": [],
+      "version": "474dce2f5ae0769d91946171c442b5f3bf67b416a4cfbdd0d4832b6d64c2a994"
     }
   },
   "pendingEntries": [
+    {
+      "id": "lucians-place:fnEpYV3ttfo:er25nui00m",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 23 December 2026",
+      "publishedAt": "2026-12-24T05:00:08Z",
+      "puzzleUrl": "https://sudokupad.app/er25nui00m",
+      "originalPuzzleUrl": "https://sudokupad.app/er25nui00m",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=fnEpYV3ttfo"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "fnEpYV3ttfo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fnEpYV3ttfo/hqdefault.jpg",
+        "durationSeconds": 1729
+      }
+    },
     {
       "id": "cracking-the-cryptic:gt4r7J52vyg:0m9eb8qrgf",
       "sourceId": "cracking-the-cryptic",
@@ -24774,6 +24802,7 @@
     "ddbndIaimtc",
     "eREMbxX_5TY",
     "fW6SNpr_2Gk",
+    "fnEpYV3ttfo",
     "gCyZQtijRNc",
     "gt4r7J52vyg",
     "h1_YNVJ8a1w",
@@ -24842,5 +24871,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 208
+  "pendingVideoCount": 209
 }
