@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2021-07-05T01:24:00Z",
-      "unscannedVideosEstimate": 1969,
-      "pageToken": "EAAaH1BUOkNKWXpJaEJFTXpCRU56ZEJNREUyUWpKRk9VWkI",
-      "pageOffset": 6550
+      "before": "2021-06-05T01:24:00Z",
+      "unscannedVideosEstimate": 1904,
+      "pageToken": "EAAaH1BUOkNQb3pJaEF3UWpoRU5EZzBPVGhETlRKRFFURkY",
+      "pageOffset": 6650
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-25T19:57:15Z",
+      "lastAttempt": "2026-12-25T22:50:59Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-25T19:57:15Z",
+      "lastAttempt": "2026-12-25T22:50:59Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20394,6 +20394,12 @@
     "puzzles/aWxkcW1ha3Zsbw.json": {
       "rules": [
         "Kropki"
+      ],
+      "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
+    },
+    "puzzles/OTRudWhzb3FseQ.json": {
+      "rules": [
+        "Arrows"
       ],
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     }
