@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2021-04-06T01:24:00Z",
-      "unscannedVideosEstimate": 1775,
-      "pageToken": "EAAaH1BUOkNONDBJaEJFUkRjMU1EaEZRMEl4TXpNNE1FTTM",
-      "pageOffset": 6750
+      "before": "2021-03-07T01:24:00Z",
+      "unscannedVideosEstimate": 1711,
+      "pageToken": "EAAaH1BUOkNKQTFJaEF3TlVKRE9FWTVPVVF3UWpWRk1EaEc",
+      "pageOffset": 6800
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-26T12:58:07Z",
+      "lastAttempt": "2026-12-26T21:46:50Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-26T12:58:07Z",
+      "lastAttempt": "2026-12-26T21:46:50Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20410,9 +20410,33 @@
     "puzzles/enJzeGttNHh2dA.json": {
       "rules": [],
       "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
+    },
+    "puzzles/bXc2ZmpnNjhpOQ.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "28dea730598a4dca80bcbcfea7daedc49aebb157a6469ebe9e9d5c851b129435"
     }
   },
   "pendingEntries": [
+    {
+      "id": "cracking-the-cryptic:2QUYfBUaXtQ:mw6fjg68i9",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Drunken Sudoku Expert Attempts A Phistomefel Puzzle?!?",
+      "publishedAt": "2026-12-26T20:30:00Z",
+      "puzzleUrl": "https://sudokupad.app/mw6fjg68i9",
+      "originalPuzzleUrl": "https://sudokupad.app/mw6fjg68i9",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=2QUYfBUaXtQ"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "2QUYfBUaXtQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2QUYfBUaXtQ/hqdefault.jpg",
+        "durationSeconds": 4841
+      }
+    },
     {
       "id": "lucians-place:fnEpYV3ttfo:er25nui00m",
       "sourceId": "lucians-place",
@@ -24708,6 +24732,7 @@
     "1t0o6iZtvm8",
     "29SR6m_ILSY",
     "2N_lg0AbYw8",
+    "2QUYfBUaXtQ",
     "33vSAyF-adI",
     "3Kxqf8xbT_I",
     "3qJu_cp1gVE",
@@ -24905,5 +24930,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 209
+  "pendingVideoCount": 210
 }
