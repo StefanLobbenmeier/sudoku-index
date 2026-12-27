@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2021-02-05T01:24:00Z",
-      "unscannedVideosEstimate": 1648,
-      "pageToken": "EAAaH1BUOkNQUTFJaEF5UXprd05qSkRNVEF4TWtWRU5FUTQ",
-      "pageOffset": 6900
+      "before": "2021-01-06T01:24:00Z",
+      "unscannedVideosEstimate": 1587,
+      "pageToken": "EAAaH1BUOkNLWTJJaEF4TUVSQ1FqUXdPVVEyTkVNeU1FTXc",
+      "pageOffset": 6950
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20232,7 +20232,7 @@
       "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-27T00:15:27Z",
+      "lastAttempt": "2026-12-27T05:40:19Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20258,7 +20258,7 @@
       "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-27T00:15:27Z",
+      "lastAttempt": "2026-12-27T05:40:19Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20423,9 +20423,75 @@
         "AntiKing"
       ],
       "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/dm0yaGV1Y2pieQ.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MTIyNi1maWlpaWl2ZS1tYXRoeS10aGlpaWlpbmdzLXRvcC1sZWZ0.json": {
+      "rules": [
+        "Kropki"
+      ],
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MTIyNi1maWlpaWl2ZS1tYXRoeS10aGlpaWlpbmdzLXRvcC1yaWdodA.json": {
+      "rules": [],
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MTIyNi1maWlpaWl2ZS1tYXRoeS10aGlpaWlpbmdzLWJvdHRvbS1sZWZ0.json": {
+      "rules": [],
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MTIyNi1maWlpaWl2ZS1tYXRoeS10aGlpaWlpbmdzLWJvdHRvbS1yaWdodA.json": {
+      "rules": [],
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
+    },
+    "puzzles/cGhpbGlwLW5ld21hbi8yMDI2MTIyNi1maWlpaWl2ZS1tYXRoeS10aGlpaWlpbmdzLWNlbnRlcg.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "265807a7df0ce99d32808b95bd889164ab421534a588c0c4aaff4da0fc0305c9"
     }
   },
   "pendingEntries": [
+    {
+      "id": "lucians-place:qTW-rDz9nU4:vm2heucjby",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 26 December 2026",
+      "publishedAt": "2026-12-27T05:00:17Z",
+      "puzzleUrl": "https://sudokupad.app/vm2heucjby",
+      "originalPuzzleUrl": "https://sudokupad.app/vm2heucjby",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=qTW-rDz9nU4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "qTW-rDz9nU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qTW-rDz9nU4/hqdefault.jpg",
+        "durationSeconds": 3814
+      }
+    },
+    {
+      "id": "lucians-place:qTW-rDz9nU4:philip-newman/20261226-fiiiiive-mathy-thiiiiings-center",
+      "sourceId": "lucians-place",
+      "title": "Daily Sudoku - 26 December 2026",
+      "publishedAt": "2026-12-27T05:00:17Z",
+      "puzzleUrl": "https://sudokupad.app/philip-newman/20261226-fiiiiive-mathy-thiiiiings-center",
+      "originalPuzzleUrl": "https://sudokupad.app/philip-newman/20261226-fiiiiive-mathy-thiiiiings-center",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=qTW-rDz9nU4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "qTW-rDz9nU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qTW-rDz9nU4/hqdefault.jpg",
+        "durationSeconds": 3814
+      }
+    },
     {
       "id": "cracking-the-cryptic:2QUYfBUaXtQ:mw6fjg68i9",
       "sourceId": "cracking-the-cryptic",
@@ -24909,6 +24975,7 @@
     "pU9_2Id5HH0",
     "pqtwYAp9xgk",
     "qKxg2WthG9o",
+    "qTW-rDz9nU4",
     "qX7qNbhunnM",
     "rDZQmwt-PnY",
     "rLdj0JKPSGg",
@@ -24939,5 +25006,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 210
+  "pendingVideoCount": 211
 }
