@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2020-09-08T01:24:00Z",
-      "unscannedVideosEstimate": 1337,
-      "pageToken": "EAAaH1BUOkNLQTRJaEJETlRreFFURkZRekl5TnpaQ05VVXk",
-      "pageOffset": 7200
+      "before": "2020-08-09T01:24:00Z",
+      "unscannedVideosEstimate": 1274,
+      "pageToken": "EAAaH1BUOkNOSTRJaEJDTkVZMFJrUXhPVGM1UlVFeVFqVkQ",
+      "pageOffset": 7250
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20243,7 +20243,7 @@
       "version": "bcfc603f3f0274bffa4a3ffd59dde6df59b7a4bf06e9d932020014070b7a8e34"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-28T06:21:49Z",
+      "lastAttempt": "2026-12-28T22:24:53Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20269,7 +20269,7 @@
       "version": "bcfc603f3f0274bffa4a3ffd59dde6df59b7a4bf06e9d932020014070b7a8e34"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-28T06:21:49Z",
+      "lastAttempt": "2026-12-28T22:24:53Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20485,9 +20485,33 @@
         "Kropki"
       ],
       "version": "bcfc603f3f0274bffa4a3ffd59dde6df59b7a4bf06e9d932020014070b7a8e34"
+    },
+    "puzzles/cWlndXhiYXFpbQ.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "bcfc603f3f0274bffa4a3ffd59dde6df59b7a4bf06e9d932020014070b7a8e34"
     }
   },
   "pendingEntries": [
+    {
+      "id": "cracking-the-cryptic:YR7fRjzirB0:qiguxbaqim",
+      "sourceId": "cracking-the-cryptic",
+      "title": "Marty's Christmas Sudoku Miracle",
+      "publishedAt": "2026-12-28T20:30:21Z",
+      "puzzleUrl": "https://sudokupad.app/qiguxbaqim",
+      "originalPuzzleUrl": "https://sudokupad.app/qiguxbaqim",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=YR7fRjzirB0"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "YR7fRjzirB0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YR7fRjzirB0/hqdefault.jpg",
+        "durationSeconds": 4509
+      }
+    },
     {
       "id": "lucians-place:qTW-rDz9nU4:vm2heucjby",
       "sourceId": "lucians-place",
@@ -24949,6 +24973,7 @@
     "Wq-K_ckoVYs",
     "XAI5NFO_jFs",
     "YOdiud-Tuuc",
+    "YR7fRjzirB0",
     "YZYVTbPixiI",
     "YrJZmCMXWZE",
     "Z5UtK2VKuWg",
@@ -25042,5 +25067,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 211
+  "pendingVideoCount": 212
 }
