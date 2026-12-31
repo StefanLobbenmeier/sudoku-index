@@ -1,10 +1,10 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2020-02-11T01:24:00Z",
-      "unscannedVideosEstimate": 942,
-      "pageToken": "EAAaH1BUOkNMQTdJaEJCTjBKR016bEZSVGRHT1RsR016bEY",
-      "pageOffset": 7600
+      "before": "2020-01-12T01:24:00Z",
+      "unscannedVideosEstimate": 908,
+      "pageToken": "EAAaH1BUOkNPSTdJaEEzTnpnNU1rTTBRVVkwTVVZeU9EYzU",
+      "pageOffset": 7650
     },
     "lucians-place": {
       "before": "2023-02-25T01:24:00Z",
@@ -20258,7 +20258,7 @@
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-30T21:02:08Z",
+      "lastAttempt": "2026-12-31T06:14:29Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20284,7 +20284,7 @@
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-30T21:02:08Z",
+      "lastAttempt": "2026-12-31T06:14:29Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20532,6 +20532,22 @@
         "KillerCages",
         "Kropki"
       ],
+      "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
+    },
+    "puzzles/ZnRwaG4zZDNiOA.json": {
+      "rules": [],
+      "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
+    },
+    "puzzles/eWZrc3p4MG0waA.json": {
+      "rules": [
+        "KillerCages",
+        "Arrows",
+        "LittleKiller"
+      ],
+      "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
+    },
+    "puzzles/REJwNFR0akRnSA.json": {
+      "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     }
   },
@@ -24895,6 +24911,26 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/7pjlPuRg3NI/hqdefault.jpg",
         "durationSeconds": 2049
       }
+    },
+    {
+      "id": "cracking-the-cryptic:73Meh3NPno4:DBp4TtjDgH",
+      "sourceId": "cracking-the-cryptic",
+      "title": "One Of The Best Logic Puzzles Ever",
+      "publishedAt": "2020-01-15T20:00:00Z",
+      "puzzleUrl": "https://sudokupad.app/DBp4TtjDgH",
+      "originalPuzzleUrl": "https://sudokupad.app/DBp4TtjDgH",
+      "links": [
+        {
+          "role": "walkthrough",
+          "mediaType": "video",
+          "url": "https://www.youtube.com/watch?v=73Meh3NPno4"
+        }
+      ],
+      "metadata": {
+        "youtubeVideoId": "73Meh3NPno4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Meh3NPno4/hqdefault.jpg",
+        "durationSeconds": 1293
+      }
     }
   ],
   "pendingVideoIds": [
@@ -24923,6 +24959,7 @@
     "5E1_idcPU9w",
     "6tYM2ClmjVo",
     "71PytVN-3Oo",
+    "73Meh3NPno4",
     "75Ht8YUekbE",
     "7EPoW2vlBTo",
     "7NwFOyzwo7A",
@@ -25111,5 +25148,5 @@
     "zbVTcjsWvAc",
     "zz3Bh-R1xP8"
   ],
-  "pendingVideoCount": 212
+  "pendingVideoCount": 213
 }
