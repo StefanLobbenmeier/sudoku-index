@@ -1,8 +1,8 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2019-12-13T01:24:00Z",
-      "unscannedVideosEstimate": 875,
+      "before": "2019-11-13T01:24:00Z",
+      "unscannedVideosEstimate": 844,
       "pageToken": "EAAaH1BUOkNKUThJaEJFTURZeU1FUTRSVVZGUVRFM1F6TTM",
       "pageOffset": 7700
     },
@@ -20258,7 +20258,7 @@
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2026-12-31T14:33:05Z",
+      "lastAttempt": "2026-12-31T23:33:28Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20284,7 +20284,7 @@
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2026-12-31T14:33:05Z",
+      "lastAttempt": "2026-12-31T23:33:28Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
@@ -20548,6 +20548,19 @@
     },
     "puzzles/REJwNFR0akRnSA.json": {
       "error": "Only square SudokuPad grids from 1\u00d71 to 9\u00d79 are supported.",
+      "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
+    },
+    "puzzles/OHl2eG5wc25mYw.json": {
+      "rules": [
+        "LittleKiller"
+      ],
+      "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
+    },
+    "puzzles/bGM0d3VlOGV6MQ.json": {
+      "rules": [
+        "Thermometers",
+        "AntiKnight"
+      ],
       "version": "ebac48d452b2ee4c7f02f011a3f40fe0970b735f181b61e2283db88eb3e218ba"
     }
   },
