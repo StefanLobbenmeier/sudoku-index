@@ -1,8 +1,8 @@
 {
   "backfill": {
     "cracking-the-cryptic": {
-      "before": "2019-06-16T01:24:00Z",
-      "unscannedVideosEstimate": 674,
+      "before": "2019-05-17T01:24:00Z",
+      "unscannedVideosEstimate": 642,
       "pageToken": "EAAaH1BUOkNOdzlJaEExUkVFd00wTXhSVGd6UlVNM09UaEY",
       "pageOffset": 7900
     },
@@ -20280,7 +20280,7 @@
       "version": "6f56e0e47673270cedfeed580cce68dc997a3cf0a6cb273e0bf5d92534a716cf"
     },
     "puzzles/c3Vkb2t1LzZkZEZQbVFnRm4.json": {
-      "lastAttempt": "2027-01-02T06:04:40Z",
+      "lastAttempt": "2027-01-02T13:38:42Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/djY0MmJicmd2cA.json": {
@@ -20306,7 +20306,7 @@
       "version": "6f56e0e47673270cedfeed580cce68dc997a3cf0a6cb273e0bf5d92534a716cf"
     },
     "puzzles/Y291bnRlcnN0YXRzLmh0bWw.json": {
-      "lastAttempt": "2027-01-02T06:04:40Z",
+      "lastAttempt": "2027-01-02T13:38:42Z",
       "error": "HTTP Error 404: Not Found"
     },
     "puzzles/bjJyMGUwMDQwaw.json": {
